@@ -10,15 +10,12 @@ Or <br>
 
 Use the camera application on your device to scan the QR code located outside the curbside reception booth <br>
 
-## Checking in patients 
-**Stay alert for new customers **
+## Checking in steps 
 
 Enter patients order number
 
-**Prompted to enter description of vehicle**
-
 Enter patients car description 
 
-**Promoted to enter any notes**
+Enter any notes (preroll redemptions, debit payment)
 
-Enter any notes regarding point redemptions or debit payments 
+Direct patient to pull forward  
