@@ -1,7 +1,7 @@
 # Table of Contents
-1. [Technology Required](#Technology-required)
+1. [Technology required](#Technology-required)
 2. [Check-in website](#Check-in-website)
-3. [Check in steps](#Check-in-steps)
+3. [Check-in steps](#Check-in-steps)
 
 # Curbside Check-In
 ## Technology required
