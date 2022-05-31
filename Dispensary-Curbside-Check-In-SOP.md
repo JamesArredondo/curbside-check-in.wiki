@@ -4,7 +4,7 @@ Chromebook or mobile phone <br>
 Walkie talkie <br>
 Handheld ID Scanner <br>
 ## Check-In Website 
-Launch the browser on your device and type in dispensarynv.com/check-in <br>
+Launch the browser on your device and enter dispensarynv.com/check-in in the address bar <br>
 
 Or <br>
 
