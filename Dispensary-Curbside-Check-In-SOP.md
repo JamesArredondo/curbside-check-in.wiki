@@ -18,4 +18,4 @@ Enter patients car description
 
 Enter any notes (preroll redemptions, debit payment)
 
-Direct patient to pull forward  
+Direct patient to pull forward and wait for cashier
